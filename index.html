@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.11.0/math.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1>Graph Calculator</h1>
+            <div class="controls">
+                <button id="addEquation" class="btn-primary">+ Add Equation</button>
+                <button id="resetView" class="btn-secondary">Reset View</button>
+            </div>
+            <div id="equationList" class="equation-list"></div>
+            <div class="axis-info">
+                <h3>Axis Ranges</h3>
+                <div id="axisRanges"></div>
+            </div>
+        </div>
+        <div class="canvas-container">
+            <canvas id="graphCanvas"></canvas>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
